@@ -102,26 +102,59 @@
         <h2>In development</h2>
       </div>
       <div class="project-grid">
-        <article class="card">
-          <h3><a href="https://github.com/ruchej-dev/photocat">photocat</a></h3>
-          <p class="meta">Rust · Apache-2.0</p>
+        <article class="card project-card" id="photocat">
+          <div class="project-head">
+            <img class="project-icon" src="assets/photocat/icon.png" width="64" height="64" loading="lazy" alt="photocat icon">
+            <div>
+              <h3><a href="https://github.com/ruchej-dev/photocat">photocat</a></h3>
+              <p class="meta">Rust · Apache-2.0 · v0.3.0</p>
+            </div>
+          </div>
+          <div class="project-shots two">
+            <figure>
+              <img src="assets/photocat/main-grid.jpg" width="760" height="459" loading="lazy" alt="photocat window with the indexed photo archive, month groups, filters and file card">
+              <figcaption>The archive after indexing: month grid, filters and file card</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/photocat/search.jpg" width="760" height="459" loading="lazy" alt="photocat semantic search for the query beach">
+              <figcaption>Local semantic search over CLIP embeddings</figcaption>
+            </figure>
+          </div>
           <p>
             A media-archive cataloguer that runs entirely on your machine: indexing, exact and
             perceptual duplicates, semantic search over CLIP embeddings, OCR for documents and
-            screenshots, face clustering, and a date-based showcase. It shows you a plan first and
-            only touches files when you pass <code>--apply</code>.
+            screenshots, face clustering, albums and integrity checks. It shows you a plan first and
+            only touches files when you pass <code>--apply</code>; originals are never modified.
           </p>
           <p class="stat">2 230 files / 21 GiB → indexing in 60 s, 2.3 M perceptual-hash comparisons in 0.03 s, CLIP embeddings at 34 ms per photo.</p>
+          <div class="project-links">
+            <a class="button" href="https://ruchej-dev.github.io/photocat/">Project page</a>
+            <a class="button ghost" href="https://github.com/ruchej-dev/photocat/releases">Releases</a>
+            <a class="button ghost" href="https://github.com/ruchej-dev/photocat">Source</a>
+          </div>
         </article>
-        <article class="card">
-          <h3><a href="https://github.com/ruchej-dev/Z3L">Z3L</a></h3>
-          <p class="meta">Rust · wgpu + egui</p>
+        <article class="card project-card" id="z3l">
+          <div class="project-head">
+            <div>
+              <h3><a href="https://github.com/ruchej-dev/Z3L">Z3L</a></h3>
+              <p class="meta">Rust · wgpu + egui · source-available · v0.1.0</p>
+            </div>
+          </div>
+          <div class="project-shots">
+            <figure>
+              <img src="assets/z3l/kitchen-render.jpg" width="1200" height="900" loading="lazy" alt="Path-traced render of a parametric kitchen with cabinets, worktops, appliances and a table">
+              <figcaption>Path-traced render of a parametric kitchen scene</figcaption>
+            </figure>
+          </div>
           <p>
             A native 3D editor for parametric cabinet furniture: dimensions, panels, materials and
             hardware in, a 3D model, an order package and a path-traced render out. Every gesture is
             a command with a stable id, so the window, the command line and the tool server edit the
             same document.
           </p>
+          <div class="project-links">
+            <a class="button ghost" href="https://github.com/ruchej-dev/Z3L">Source</a>
+          </div>
         </article>
       </div>
       <p class="muted">

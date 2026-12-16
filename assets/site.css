@@ -372,6 +372,77 @@ h3 a:hover {
   font-size: 0.86rem;
 }
 
+.project-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.project-head h3 {
+  margin: 0;
+}
+
+.project-head .meta {
+  margin: 0;
+}
+
+.project-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.project-shots {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin: 0 0 14px;
+}
+
+.project-shots.two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.project-shots figure {
+  margin: 0;
+}
+
+.project-shots img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.project-shots figcaption {
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 0.72rem;
+  line-height: 1.35;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.project-links .button {
+  min-height: 38px;
+  padding: 7px 12px;
+  font-size: 0.86rem;
+}
+
 .stat {
   color: var(--green);
   font-size: 0.9rem;
@@ -449,6 +520,10 @@ h3 a:hover {
   }
 
   .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-shots.two {
     grid-template-columns: 1fr;
   }
 

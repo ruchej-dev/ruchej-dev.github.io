@@ -24,11 +24,14 @@ available at once.
 
 ## In development
 
-**[photocat](https://github.com/ruchej-dev/photocat)** · Rust · Apache-2.0
+**[photocat](https://github.com/ruchej-dev/photocat)** · Rust · Apache-2.0 · [project page](https://ruchej-dev.github.io/photocat/)
 
 A media-archive cataloguer that runs entirely on your machine: indexing, exact and perceptual
 duplicates, semantic search over CLIP embeddings, OCR for documents and screenshots, face clustering,
-and a date-based showcase. It shows you a plan first and only touches files when you pass `--apply`.
+albums and integrity checks. It shows you a plan first and only touches files when you pass
+`--apply`; originals are never modified.
+
+![photocat: the archive after indexing](assets/photocat/main-grid.jpg)
 
 2 230 files / 21 GiB → indexing in 60 s, 2.3 M perceptual-hash comparisons in 0.03 s,
 CLIP embeddings at 34 ms per photo.
@@ -38,6 +41,8 @@ CLIP embeddings at 34 ms per photo.
 A native 3D editor for parametric cabinet furniture: dimensions, panels, materials and hardware in,
 a 3D model, an order package and a path-traced render out. Every gesture is a command with a stable
 id, so the window, the command line and the tool server edit the same document.
+
+![Z3L: path-traced kitchen render](assets/z3l/kitchen-render.jpg)
 
 Both are works in progress. The code is public, the architecture and the ADRs are written down, and
 changes land in small commits — that is deliberate: I'd rather show the process than a polished

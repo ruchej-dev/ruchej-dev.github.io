@@ -1,0 +1,134 @@
+{
+  "site": {
+    "url": "https://ruchej-dev.github.io/",
+    "repo": "git@github-dev:ruchej-dev/ruchej-dev.github.io.git",
+    "branch": "main",
+    "entry": "index.html",
+    "readme": "README.md",
+    "stylesheet": "assets/site.css"
+  },
+  "projects": [
+    {
+      "id": "stopokhod",
+      "name": "Stopokhod / Стопоход",
+      "status": "shipped",
+      "local": "../stopokhod",
+      "repo": "https://github.com/ruchej-dev/stopokhod",
+      "license": "Stopokhod Non-Commercial License 1.1",
+      "versionFile": "version.properties",
+      "infoFiles": [
+        "README.md",
+        "CHANGELOG.md",
+        "docs/PRIVACY.md",
+        "docs/play/store-listing-ru.md",
+        "docs/play/rustore/ru/",
+        "docs/icons/01-warm_512.png"
+      ],
+      "links": {
+        "rustore": "https://www.rustore.ru/catalog/app/com.stopokhod.app",
+        "releases": "https://github.com/ruchej-dev/stopokhod/releases",
+        "fdroid": "https://ruchej-dev.github.io/stopokhod-fdroid/",
+        "source": "https://github.com/ruchej-dev/stopokhod",
+        "privacy": "https://github.com/ruchej-dev/stopokhod/blob/main/docs/PRIVACY.md"
+      },
+      "assets": [
+        {
+          "src": "docs/icons/01-warm_512.png",
+          "dst": "assets/stopokhod/icon.png",
+          "width": 256
+        },
+        {
+          "src": "docs/icons/01-warm_512.png",
+          "dst": "assets/favicon.png",
+          "width": 256
+        },
+        {
+          "src": "docs/play/rustore/ru/01_today.jpg",
+          "dst": "assets/stopokhod/today.jpg",
+          "width": 540
+        },
+        {
+          "src": "docs/play/rustore/ru/06_route_map.jpg",
+          "dst": "assets/stopokhod/route-map.jpg",
+          "width": 540
+        },
+        {
+          "src": "docs/play/rustore/ru/04_workout_active.jpg",
+          "dst": "assets/stopokhod/workout.jpg",
+          "width": 540
+        },
+        {
+          "src": "docs/play/rustore/ru/08_widgets.jpg",
+          "dst": "assets/stopokhod/widgets.jpg",
+          "width": 540
+        }
+      ]
+    },
+    {
+      "id": "photocat",
+      "name": "photocat",
+      "status": "in-development",
+      "local": "../photocat",
+      "repo": "https://github.com/ruchej-dev/photocat",
+      "page": "https://ruchej-dev.github.io/photocat/",
+      "license": "Apache-2.0",
+      "versionFile": "Cargo.toml",
+      "infoFiles": [
+        "README.md",
+        "docs/index.md",
+        "docs/SCREENSHOTS.md",
+        "CHANGELOG.md"
+      ],
+      "links": {
+        "page": "https://ruchej-dev.github.io/photocat/",
+        "releases": "https://github.com/ruchej-dev/photocat/releases",
+        "source": "https://github.com/ruchej-dev/photocat"
+      },
+      "assets": [
+        {
+          "src": "assets/photocat-icon-256.png",
+          "dst": "assets/photocat/icon.png",
+          "width": 256
+        },
+        {
+          "src": "docs/screenshots/en/main-grid.jpg",
+          "dst": "assets/photocat/main-grid.jpg",
+          "width": 760
+        },
+        {
+          "src": "docs/screenshots/en/search.jpg",
+          "dst": "assets/photocat/search.jpg",
+          "width": 760
+        }
+      ]
+    },
+    {
+      "id": "z3l",
+      "name": "Z3L",
+      "status": "in-development",
+      "local": "../vibe-pro/z3l",
+      "repo": "https://github.com/ruchej-dev/Z3L",
+      "license": "Z3L Non-Commercial License 1.0",
+      "versionFile": "Cargo.toml",
+      "infoFiles": [
+        "README.md",
+        "PROJECT.md",
+        "plan/STATUS.md",
+        "docs/philosophy.md",
+        "CHANGELOG.md"
+      ],
+      "links": {
+        "source": "https://github.com/ruchej-dev/Z3L"
+      },
+      "assets": [
+        {
+          "src": "local/scenes/studio-work/kitchen-final-render.png",
+          "dst": "assets/z3l/kitchen-render.jpg",
+          "width": 1200,
+          "format": "jpeg",
+          "optionalSource": true
+        }
+      ]
+    }
+  ]
+}
