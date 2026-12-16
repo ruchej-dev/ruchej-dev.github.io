@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aleksandr Vinogradov (ruchej) — local-first tools</title>
+  <meta name="description" content="Aleksandr Vinogradov (ruchej) builds local-first software: native Rust tools and Stopokhod, a private Android step tracker with no ads, accounts or telemetry.">
+  <meta property="og:title" content="Aleksandr Vinogradov (ruchej) — local-first tools">
+  <meta property="og:description" content="Native Rust tools and Stopokhod, a private Android step tracker with no ads, accounts or telemetry.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ruchej-dev.github.io/">
+  <meta property="og:image" content="https://ruchej-dev.github.io/assets/stopokhod/route-map.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top">ruchej<span>.dev</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#stopokhod">Stopokhod</a>
+        <a href="#projects">Projects</a>
+        <a href="#how">How it's built</a>
+        <a href="#support">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Aleksandr Vinogradov · ruchej</p>
+      <h1>Hi, I'm Aleksandr <span class="wave">👋</span></h1>
+      <p class="lead">
+        I build <strong>local-first software</strong>: native Rust tools and an Android step tracker.
+        No accounts, no telemetry — your data stays on your device, and nothing is changed or deleted
+        without an explicit action.
+      </p>
+      <div class="links">
+        <a class="pill" href="https://t.me/ruchej_dev">Telegram <span>@ruchej_dev</span></a>
+        <a class="pill" href="https://github.com/ruchej-dev">GitHub <span>@ruchej-dev</span></a>
+        <a class="pill" href="https://github.com/sponsors/ruchej-dev">Sponsor <span>GitHub Sponsors</span></a>
+      </div>
+    </section>
+
+    <section id="stopokhod" class="app-card">
+      <div class="app-head">
+        <img class="app-icon" src="assets/stopokhod/icon.png" width="96" height="96" alt="Stopokhod turtle icon">
+        <div>
+          <p class="eyebrow">Shipped Android app · Free · No ads</p>
+          <h2>Stopokhod <span class="muted">/ Стопоход</span></h2>
+          <p>
+            A private step tracker and activity diary for Android: today's steps, distance and
+            calories, 7- and 30-day reports, home-screen widgets and full GPS workouts. No accounts,
+            subscriptions or telemetry, and every feature is available at once.
+          </p>
+        </div>
+      </div>
+
+      <div class="shots" aria-label="Stopokhod screenshots">
+        <figure>
+          <img src="assets/stopokhod/today.jpg" width="540" height="960" loading="lazy" alt="Stopokhod Today screen with 12 480 steps, goal reached and a 12-day streak">
+          <figcaption>Today, goal streak and manual step editing</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/stopokhod/route-map.jpg" width="540" height="960" loading="lazy" alt="Recorded GPS route on a map with Start and Finish markers and GPX/KML buttons">
+          <figcaption>GPS route map with filtered and smoothed track</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/stopokhod/workout.jpg" width="540" height="960" loading="lazy" alt="Active lap workout with distance, steps, speed, cadence and lap counter">
+          <figcaption>Free and Laps workouts with exact lap distance</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/stopokhod/widgets.jpg" width="540" height="960" loading="lazy" alt="Stopokhod 2×2 and 2×1 home-screen widgets">
+          <figcaption>2×2 and 2×1 home-screen widgets</figcaption>
+        </figure>
+      </div>
+
+      <ul class="features">
+        <li><strong>Today &amp; reports:</strong> goal ring, streak, manual step correction, weekly chart, 30-day heatmap and top-3 days with medals.</li>
+        <li><strong>GPS workouts:</strong> Free and Laps modes, exact lap distance and speed, GPS lap measurement, optional route recording on OSM, OpenTopoMap, CARTO or Google maps.</li>
+        <li><strong>Clean GPS tracks:</strong> inaccurate or impossible points are rejected and the route is smoothed with a Kalman/RTS filter; raw and corrected routes can be compared, exported to GPX/KML and opened in Google or Yandex Maps.</li>
+        <li><strong>Made to fit:</strong> widgets, four launcher icons, English and Russian, light and dark themes, large font support, optional Health Connect sync.</li>
+        <li><strong>Your data stays yours:</strong> no ads, accounts or telemetry; CSV / JSON / GPX export, CSV import, workout trash with 1–7 day recovery and explicit cleanup tools.</li>
+      </ul>
+
+      <div class="cta-row">
+        <a class="button primary" href="https://www.rustore.ru/catalog/app/com.stopokhod.app">Get on RuStore</a>
+        <a class="button" href="https://github.com/ruchej-dev/stopokhod/releases">GitHub Releases</a>
+        <a class="button" href="https://ruchej-dev.github.io/stopokhod-fdroid/">F-Droid repository</a>
+        <a class="button ghost" href="https://github.com/ruchej-dev/stopokhod">Source &amp; docs</a>
+      </div>
+      <p class="fineprint">
+        Source-available under the Stopokhod Non-Commercial License 1.1 · Android 8.0+ ·
+        <a href="https://github.com/ruchej-dev/stopokhod/blob/main/docs/PRIVACY.md">Privacy notes</a>
+      </p>
+    </section>
+
+    <section id="projects">
+      <div class="section-head">
+        <p class="eyebrow">Rust · in development</p>
+        <h2>In development</h2>
+      </div>
+      <div class="project-grid">
+        <article class="card">
+          <h3><a href="https://github.com/ruchej-dev/photocat">photocat</a></h3>
+          <p class="meta">Rust · Apache-2.0</p>
+          <p>
+            A media-archive cataloguer that runs entirely on your machine: indexing, exact and
+            perceptual duplicates, semantic search over CLIP embeddings, OCR for documents and
+            screenshots, face clustering, and a date-based showcase. It shows you a plan first and
+            only touches files when you pass <code>--apply</code>.
+          </p>
+          <p class="stat">2 230 files / 21 GiB → indexing in 60 s, 2.3 M perceptual-hash comparisons in 0.03 s, CLIP embeddings at 34 ms per photo.</p>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/ruchej-dev/Z3L">Z3L</a></h3>
+          <p class="meta">Rust · wgpu + egui</p>
+          <p>
+            A native 3D editor for parametric cabinet furniture: dimensions, panels, materials and
+            hardware in, a 3D model, an order package and a path-traced render out. Every gesture is
+            a command with a stable id, so the window, the command line and the tool server edit the
+            same document.
+          </p>
+        </article>
+      </div>
+      <p class="muted">
+        Both are works in progress. The code is public, the architecture and ADRs are written down,
+        and changes land in small commits — that is deliberate: I'd rather show the process than a
+        polished screenshot.
+      </p>
+    </section>
+
+    <section id="how">
+      <div class="section-head">
+        <p class="eyebrow">Engineering notes</p>
+        <h2>How it's built</h2>
+      </div>
+      <ul class="link-list">
+        <li><a href="https://github.com/ruchej-dev/photocat/blob/main/docs/ARCHITECTURE.md">photocat docs/ARCHITECTURE.md</a> · <a href="https://github.com/ruchej-dev/photocat/blob/main/docs/DECISIONS.md">docs/DECISIONS.md</a> — architecture and the ADR log</li>
+        <li><a href="https://github.com/ruchej-dev/photocat/blob/main/AGENTS.md">photocat AGENTS.md</a> · <a href="https://github.com/ruchej-dev/stopokhod/blob/main/AGENTS.md">Stopokhod AGENTS.md</a> — the rules the codebases are held to</li>
+        <li><a href="https://github.com/ruchej-dev/stopokhod/blob/main/README.md">Stopokhod README</a> · <a href="https://github.com/ruchej-dev/stopokhod/blob/main/CHANGELOG.md">CHANGELOG</a> · <a href="https://github.com/ruchej-dev/stopokhod/blob/main/docs/PRIVACY.md">privacy notes</a></li>
+      </ul>
+    </section>
+
+    <section id="older">
+      <div class="section-head">
+        <p class="eyebrow">Archive</p>
+        <h2>Older experiments</h2>
+      </div>
+      <p class="inline-links">
+        <a href="https://github.com/ruchej-dev/eventflow">eventflow</a> — event collection and aggregation service, Python ·
+        <a href="https://github.com/ruchej-dev/pulse">pulse</a> — communication platform ·
+        <a href="https://github.com/ruchej-dev/vms-prototype">vms-prototype</a> — prototype
+      </p>
+    </section>
+
+    <section id="support" class="support">
+      <div>
+        <p class="eyebrow">Get updates &amp; support</p>
+        <h2>Everything here is free and stays free</h2>
+        <p>
+          Releases, changelogs and “how it's built” notes: <a href="https://t.me/ruchej_dev">@ruchej_dev</a>.
+          If a tool saves you time: star the repo you use, report a bug with a clear repro, or
+          sponsor on GitHub.
+        </p>
+      </div>
+      <div class="cta-row">
+        <a class="button primary" href="https://github.com/sponsors/ruchej-dev">Sponsor on GitHub</a>
+        <a class="button" href="https://t.me/ruchej_dev">Telegram channel</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Aleksandr Vinogradov</span>
+      <span>Local-first by default · no accounts · no telemetry</span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,10 +1,26 @@
 ### Hi, I'm Aleksandr 👋
 
-I build **native, local-first tools in Rust**. No Electron, no accounts, no telemetry — your data
-stays on your disk, and nothing is deleted or renamed without an explicit flag.
+I build **local-first software**: native Rust tools and an Android step tracker. No accounts, no
+telemetry — your data stays on your device, and nothing is deleted or renamed without an explicit
+action.
 
 [![Telegram](https://img.shields.io/badge/Telegram-%40ruchej__dev-26A5E4?logo=telegram&logoColor=white)](https://t.me/ruchej_dev)
 [![Sponsor](https://img.shields.io/badge/Sponsor-ruchej--dev-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ruchej-dev)
+
+## Shipped
+
+**[Stopokhod / Стопоход](https://github.com/ruchej-dev/stopokhod)** · Android · Kotlin + Jetpack Compose
+
+A private step tracker and activity diary: today's steps, distance and calories, 7- and 30-day
+reports, home-screen widgets, Free/Laps workouts with GPS lap measurement and route recording.
+Recorded routes are filtered and smoothed (Kalman/RTS), can be compared with the raw track and
+exported to GPX/KML. No ads, accounts, subscriptions or telemetry; it is free with every feature
+available at once.
+
+- [RuStore](https://www.rustore.ru/catalog/app/com.stopokhod.app)
+- [GitHub Releases](https://github.com/ruchej-dev/stopokhod/releases)
+- [F-Droid repository](https://ruchej-dev.github.io/stopokhod-fdroid/)
+- [Source, docs and privacy notes](https://github.com/ruchej-dev/stopokhod)
 
 ## In development
 
