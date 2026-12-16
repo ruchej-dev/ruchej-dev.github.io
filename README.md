@@ -15,7 +15,8 @@ A private step tracker and activity diary: today's steps, distance and calories,
 reports, home-screen widgets, Free/Laps workouts with GPS lap measurement and route recording.
 Recorded routes are filtered and smoothed (Kalman/RTS), can be compared with the raw track and
 exported to GPX/KML. No ads, accounts, subscriptions or telemetry; it is free with every feature
-available at once.
+available at once. Source-available under the
+[Stopokhod Non-Commercial License 1.1](https://github.com/ruchej-dev/stopokhod/blob/main/LICENSE).
 
 - [RuStore](https://www.rustore.ru/catalog/app/com.stopokhod.app)
 - [GitHub Releases](https://github.com/ruchej-dev/stopokhod/releases)
@@ -36,7 +37,8 @@ albums and integrity checks. It shows you a plan first and only touches files wh
 2 230 files / 21 GiB → indexing in 60 s, 2.3 M perceptual-hash comparisons in 0.03 s,
 CLIP embeddings at 34 ms per photo.
 
-**[Z3L](https://github.com/ruchej-dev/Z3L)** · Rust · `wgpu` + `egui`
+**[Z3L](https://github.com/ruchej-dev/Z3L)** · Rust · `wgpu` + `egui` · source-available
+([Z3L Non-Commercial License 1.0](https://github.com/ruchej-dev/Z3L/blob/main/LICENSE))
 
 A native 3D editor for parametric cabinet furniture: dimensions, panels, materials and hardware in,
 a 3D model, an order package and a path-traced render out. Every gesture is a command with a stable
